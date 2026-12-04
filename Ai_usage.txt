@@ -1,0 +1,23 @@
+AI USAGE DECLARATION
+AI Tool Used: ChatGPT (OpenAI)
+
+I used ChatGPT as an AI-assisted learning and development tool while working on the CSE489 Smart Geo-Tagged Landmarks v5 Android application.
+
+ChatGPT assisted with interpreting the assignment and documented API, designing and implementing Kotlin and XML application code, Room persistence, WorkManager visit processing, REST integration, map and list screens, location retrieval, image selection and camera capture, input validation, professional user-facing messages, credential protection, debugging and preparing setup and testing instructions.
+
+A previous year's project was supplied for a comparison of feature coverage and usability. The refinement was independently written against the current assignment and API reference; no code from the reference project was incorporated. The application uses only the faculty-provided backend for landmark operations.
+
+The earlier application was built and launched in Android Studio on the development laptop, and the existing unit tests were run. The professional refinement was built and all seven JUnit tests passed on the development laptop. The follow-up map controls, input handling and simplified management interface were AI-assisted. The follow-up map/navigation build and installation succeeded. The final duplicate-zoom correction and consolidation of gallery/file selection into one Choose photo action were also AI-assisted. The latest AI-assisted correction handles incomplete API records independently, improves the score filter, restores native Photo Picker and removes manual restore-by-ID. Its build and complete live functional tests still need to be performed and recorded by me before submission. I will review and understand the implementation and update this declaration with the testing actually completed.
+
+I acknowledge the use of ChatGPT for coding assistance, debugging, explanations and development guidance throughout this assignment.
+
+The subsequent AI-assisted update makes the image part optional as documented by the API, preserves score display precision and clarifies post-visit refresh status. Build and live tests for this update must still be performed on my development device.
+
+AI also assisted with separating metadata refresh from image caching, shared synchronization
+status, live score display and sanitized diagnostics. Actual build and device tests must
+be performed and recorded by the student.
+
+AI also assisted with the Add/View management sections, one-click restoration and
+preparing an offline persistence and synchronization test procedure. The previous
+refresh reliability build and metadata commit were observed on the development
+emulator. The new management version and offline tests require device verification.

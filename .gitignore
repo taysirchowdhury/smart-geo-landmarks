@@ -1,0 +1,56 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local diagnostics and backups
+*.log
+*.bak
+*.env
+.env*
+
+# Android and Gradle generated files
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+
+# Generated binaries and logs
+*.apk
+*.aab
+*.log
+*.hprof
+
+# Credentials and private configuration
+.env
+.env.*
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+
+# Local database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Temporary files and backups
+*.zip
+*.bak
+*-backup-*/
+.DS_Store
+Thumbs.db
+
+# Include required Gradle wrapper
+!/gradle/wrapper/gradle-wrapper.jar
+

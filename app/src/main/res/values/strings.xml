@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Smart Landmarks</string>
+    <string name="tab_map">Map</string>
+    <string name="tab_landmarks">Landmarks</string>
+    <string name="tab_activity">Activity</string>
+    <string name="tab_add">Add/View</string>
+</resources>

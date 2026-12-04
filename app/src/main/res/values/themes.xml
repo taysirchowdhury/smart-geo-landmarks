@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.SmartLandmarks" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#176B60</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#46665E</item>
+        <item name="android:statusBarColor">#F5F8F6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#176B60</item>
+        
+        <item name="android:windowBackground">#F5F8F6</item>
+    </style>
+</resources>
